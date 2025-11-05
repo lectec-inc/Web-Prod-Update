@@ -1,5 +1,14 @@
 ; Version 5.0 - ESC ESP32 Receiver
 
+;; ============================================================================
+;; Follow these steps to upload:
+;; 1. Click the '+ New Tab' button to the upper right
+;; 2. Select the file device-led-control.lisp
+;; 3. Select the tab LECTEC_ESC.lisp (main)
+;; 4. Click the Upload button
+;; ============================================================================
+
+
 (import "pkg@://vesc_packages/lib_code_server/code_server.vescpkg" 'code-server)
 (read-eval-program code-server)
 
@@ -85,7 +94,7 @@
 (def program-evaluation-result nil)
 
 ; PRODUCTION - New optimized LED control system
-(import "/home/web_user/led-control.lisp" 'led-stripe-control)
+(import "/home/web_user/device-led-control.lisp" 'led-stripe-control)
 
 (setq program-evaluation-result
         (match (trap (read-eval-program led-stripe-control))

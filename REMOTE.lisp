@@ -1,5 +1,14 @@
 ; Version 5.0 - Remote
 
+;; ============================================================================
+;; Follow these steps to upload:
+;; 1. Click the '+ New Tab' button to the upper right
+;; 2. Select the file remote-utils-all.lisp
+;; 3. Select the tab REMOTE.lisp (main)
+;; 4. Click the Upload button
+;; ============================================================================
+
+
 (def broadcast_add '(255 255 255 255 255 255))
 (def pairing-zero-mac '(0 0 0 0 0 0))
 (def mac_rx '())
